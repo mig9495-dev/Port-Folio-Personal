@@ -33,7 +33,7 @@ export const PROFILE_DATA = {
   headlineItalic: 'seguridad privada,',
   headlineEnd: 'logística y trato directo.',
   intro:
-    'Soy Miguel Lijo Fernandez. A lo largo de mi vida laboral he combinado la responsabilidad de la vigilancia de seguridad titulada con el dinamismo del reparto en furgoneta, la distribución territorial en Gipuzkoa y la atención al público. Actualmente soy pensionista en situación de incapacidad permanente absoluta.',
+    'Soy Miguel Lijo Fernandez. A lo largo de mi vida laboral he trabajado durante 13 años como vigilante de seguridad titulado, además de haber ejercido como comercial en varias empresas durante varias temporadas, repartidor con furgoneta, distribuidor de publicidad en Gipuzkoa, en limpieza y en tienda de animales. Actualmente soy pensionista en situación de incapacidad permanente absoluta.',
   images: {
     portrait: '/src/assets/images/miguel_portrait_1795683383544.jpg',
     heroArchitecture: '/src/assets/images/hero_security_architecture_1795683384638.jpg',
@@ -101,8 +101,25 @@ export const EXPERIENCES: ExperienceItem[] = [
     emphasisQuote: 'Recorrido directo por Gipuzkoa realizando labores de distribución publicitaria.',
   },
   {
-    id: 'servicios-limpieza',
+    id: 'comercial-empresas',
     order: '04.',
+    role: 'Comercial',
+    sector: 'Actividad Comercial',
+    category: 'servicios',
+    duration: 'Varias temporadas en varias empresas',
+    location: 'Ámbito comercial',
+    summary:
+      'Experiencia como comercial desarrollada durante varias temporadas en distintas empresas, orientada al contacto directo con clientes y a la representación de servicios y productos.',
+    highlights: [
+      'Trabajo como comercial durante varias temporadas en varias empresas.',
+      'Trato directo, cercano y formal en la atención y captación de clientes.',
+      'Capacidad de adaptación a diferentes equipos y entornos empresariales.',
+    ],
+    emphasisQuote: 'Trato directo y constancia comercial en distintas empresas y temporadas.',
+  },
+  {
+    id: 'servicios-limpieza',
+    order: '05.',
     role: 'Limpieza',
     sector: 'Servicios de Limpieza',
     category: 'servicios',
@@ -119,7 +136,7 @@ export const EXPERIENCES: ExperienceItem[] = [
   },
   {
     id: 'tienda-animales',
-    order: '05.',
+    order: '06.',
     role: 'Tienda de Animales',
     sector: 'Comercio y Atención al Público',
     category: 'servicios',
@@ -166,14 +183,14 @@ export const COMPETENCIES: CompetencyBlock[] = [
   {
     id: 'trato-servicio',
     number: '03.',
-    title: 'Limpieza y Comercio',
-    subtitle: 'Limpieza · Tienda de animales',
+    title: 'Comercial, Limpieza y Comercio',
+    subtitle: 'Comercial · Limpieza · Tienda de animales',
     description:
-      'Experiencia previa en servicios de limpieza y en tienda de animales, aportando versatilidad, trato correcto al público y constancia.',
+      'Experiencia como comercial durante varias temporadas en varias empresas, además de trabajos previos en limpieza y en tienda de animales.',
     points: [
-      'Trabajos de limpieza y orden',
-      'Atención en tienda de animales',
-      'Adaptación a distintos entornos laborales',
+      'Comercial en varias empresas y temporadas',
+      'Atención al público en tienda de animales',
+      'Trabajos de limpieza y mantenimiento',
     ],
   },
 ];

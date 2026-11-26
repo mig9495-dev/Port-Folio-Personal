@@ -17,7 +17,7 @@ const CATEGORY_TABS: {id: ExperienceCategory; label: string}[] = [
   {id: 'todas', label: 'Toda la trayectoria'},
   {id: 'seguridad', label: 'Seguridad privada'},
   {id: 'logistica', label: 'Logística y reparto'},
-  {id: 'servicios', label: 'Comercio y servicios'},
+  {id: 'servicios', label: 'Comercial y servicios'},
 ];
 
 interface SafeImageProps {
@@ -286,8 +286,9 @@ export default function App() {
 
                 <p className="text-base leading-relaxed text-[#4A5568]">
                   A lo largo de mi trayectoria he trabajado en tienda de animales, como distribuidor
-                  de publicidad en Gipuzkoa, en limpieza y como repartidor con furgoneta. Mi último
-                  trabajo fue como{' '}
+                  de publicidad en Gipuzkoa, en limpieza, como repartidor con furgoneta y también
+                  como comercial durante varias temporadas en varias empresas. Mi último trabajo fue
+                  como{' '}
                   <strong className="font-semibold text-[#0B1F3A]">
                     vigilante de seguridad titulado durante 13 años
                   </strong>
@@ -315,7 +316,8 @@ export default function App() {
                     </h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-[#4A5568]">
                       Experiencia en seguridad privada titulada, reparto con furgoneta,
-                      distribución de publicidad en Gipuzkoa, limpieza y tienda de animales.
+                      distribución de publicidad en Gipuzkoa, labor comercial en varias empresas,
+                      limpieza y tienda de animales.
                     </p>
                   </div>
                 </div>
@@ -344,7 +346,7 @@ export default function App() {
                   <span className="italic font-semibold text-[#334155]">por áreas de actividad</span>
                 </h2>
                 <p className="mt-3 text-base leading-relaxed text-[#4A5568]">
-                  Cinco etapas profesionales claramente diferenciadas que reflejan adaptación,
+                  Seis etapas profesionales claramente diferenciadas que reflejan adaptación,
                   constancia y responsabilidad progresiva.
                 </p>
               </div>
